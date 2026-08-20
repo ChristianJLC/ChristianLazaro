@@ -56,7 +56,7 @@ export default function Hero() {
           <div className={styles.radar} aria-hidden="true" />
           <div className={`${styles.frame} hudCorners`}>
             <div className={styles.frameInner}>
-              <span className={styles.avatarText}>CJ</span>
+              <img src="/perfil.jpg" alt="Christian" className={styles.avatarImage} />
             </div>
           </div>
         </div>
