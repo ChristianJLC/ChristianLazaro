@@ -1,0 +1,37 @@
+.footer {
+  padding-block: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.copy {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.toTop {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  clip-path: polygon(8px 0, 100% 0, 100% 100%, 0 100%, 0 8px);
+  transition: box-shadow 0.25s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease);
+}
+
+.toTop:hover {
+  border-color: var(--neon);
+  color: var(--accent);
+  box-shadow: var(--glow-sm);
+}
+
+.toTop svg { width: 16px; height: 16px; }
